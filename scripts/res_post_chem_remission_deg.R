@@ -57,7 +57,7 @@ dds <- dds[rowSums(counts(dds)) >=10, ]
 
 # run deseq2 
 dds <- DESeq(dds)
-
+saveRDS(dds, file = "beataml_data/analysed/residual_post_chem/DESeq2_results.rds")
 # extracting results 
 res <- results(dds)
 
