@@ -1,0 +1,5 @@
+category,record_count,percentage
+original_records,63395,100.0
+single_agent_records,63395,100.0
+other_treatment_type_records,0,0.0
+missing_treatment_type_records,0,0.0

@@ -17,3 +17,7 @@ mkdir sample_mapping
 mkdir rna_expression
 mkdir mutation 
 mkdir clinical
+
+# filter all single-agent data 
+cd /Users/shreyasree/Documents/GitHub/AML_RNA_Seq_Analysis
+python scripts/qc/single_agent_filter.py --input data/raw/beataml_probit_curve_fits_v4_dbgap.txt --output data/single_agent_filter
