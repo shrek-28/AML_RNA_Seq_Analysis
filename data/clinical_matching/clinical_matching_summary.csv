@@ -1,0 +1,13 @@
+metric,value
+clinical_records,942
+clinical_records_with_direct_rna_id,698
+clinical_records_with_recovered_rna_id,0
+clinical_records_with_ambiguous_dna_mapping,0
+clinical_records_without_unique_rna_mapping,244
+provisional_candidate_samples,671
+candidate_samples_with_clinical_metadata,671
+candidate_samples_without_clinical_metadata,0
+matched_clinical_records,671
+clinical_records_without_candidate_match,271
+unique_matched_rna_samples,671
+unique_matched_subjects,613

@@ -1,0 +1,543 @@
+dbgap_rnaseq_sample,dbgap_subject_id_response,response_records,unique_inhibitors,has_ic50_eligible,has_auc_eligible,patientId,dbgap_subject_id_mapping,labId,rna_seq_id,rna_control,rna_include_in_analysis,dbgap_dnaseq_sample,dna_seq_id,dna_capture_type,dna_include_in_analysis,analysisDrug,control_category,rna_include_in_analysis_bool,is_healthy_control,is_non_control,is_unclassified,present_in_expression,aml_analysis_eligible,present_in_mapping
+BA2000R,2304,111,111,True,True,2235,2304,15-00615,15-00615,No,yes,BA2000D,15-00615,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2003R,2491,109,109,True,True,819,2491,13-00147,13-00147,No,yes,BA2003D,40-00095,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2006R,2020,108,108,True,True,1540,2020,14-00240,14-00240,No,no,BA2006D,20-00115,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA2011R,2280,119,119,True,True,4263,2280,16-01216,20-00504,No,yes,BA2011D,20-00543,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2022R,2318,117,117,True,True,2706,2318,16-00498,20-00417,No,yes,BA2022D,20-00206,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2025R,2429,108,108,True,True,1161,2429,14-00015,14-00015,No,yes,BA2025D,20-00178,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2031R,2387,112,112,True,True,2204,2387,15-00563,15-00563,No,yes,BA2031D,20-00184,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2032R,2022,114,114,True,True,1118,2022,13-00262,13-00262,No,yes,BA2032D,20-00175,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2033R,2432,114,114,True,True,2310,2432,15-00766,15-00766,No,yes,BA2033D,15-00766,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2034R,2080,119,119,True,True,2314,2080,15-00939,15-00939,No,yes,BA2034D,20-00225,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2035R,2424,109,109,True,True,2265,2424,15-00670,15-00670,No,yes,BA2035D,20-00216,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2036R,2445,112,112,True,True,2068,2445,15-00302,15-00302,No,yes,BA2036D,20-00182,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2037R,2182,121,121,True,True,2712,2182,16-00510,20-00094,No,yes,BA2037D,20-00290,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2040R,2085,9,9,True,True,2694,2085,17-00059,30-00574,No,yes,BA2040D,20-00545,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2050R,2270,73,73,True,True,1353,2270,13-00581,13-00581,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2052R,2412,107,107,True,True,2147,2412,15-00464,15-00464,No,yes,BA2052D,15-00464,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2053R,2370,98,98,True,True,1752,2370,14-00613,14-00613,No,yes,BA2053D,14-00613,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2055R,2193,115,115,True,True,829,2193,12-00301,12-00301,No,no,,,,,yes,,False,False,True,False,False,False,True
+BA2065R,2029,112,112,True,True,1532,2029,15-00482,15-00482,No,yes,BA2065D,15-00482,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2066R,2066,104,104,True,True,2214,2066,15-00578,15-00578,No,yes,BA2066D,20-00170,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2068R,2469,115,115,True,True,1011,2469,13-00098,13-00098,No,yes,BA2068D,13-00098,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2069R,2179,110,110,True,True,1255,2179,13-00513,13-00513,No,yes,BA2069D,13-00513,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2072R,2115,111,111,True,True,1243,2115,13-00487,13-00487,No,yes,BA2072D,13-00487,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2079R,2224,115,115,True,True,4201,2224,16-01192,20-00501,No,yes,BA2079D,20-00465,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2080R,2135,98,98,True,True,1754,2135,14-00618,14-00618,No,yes,BA2080D,14-00618,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2082R,2126,13,13,True,True,4229,2126,16-01093,20-00459,No,yes,BA2082D,20-00442,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2087R,2221,115,115,True,True,1197,2221,13-00425,13-00425,No,yes,BA2087D,13-00425,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2089R,2080,115,115,True,True,2314,2080,15-00777,15-00777,No,yes,BA2089D,15-00777,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2093R,2343,16,16,True,True,2234,2343,15-00614,15-00614,No,yes,BA2093D,15-00614,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2095R,2054,95,95,True,True,1711,2054,14-00546,14-00546,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2096R,2121,106,106,True,True,1814,2121,14-00815,14-00815,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2097R,2201,18,18,True,True,2464,2201,16-00007,16-00007,No,yes,BA2097D,20-00562,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2098R,2414,17,17,True,True,4028,2414,16-00810,20-00337,No,yes,BA2098D,20-00272,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2100R,2485,115,115,True,True,1257,2485,13-00515,13-00515,No,yes,BA2100D,13-00515,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2104R,2378,111,111,True,True,1027,2378,13-00123,13-00123,No,yes,BA2104D,40-00094,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2106R,2055,115,115,True,True,1153,2055,13-00331,13-00331,No,yes,BA2106D,13-00331,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2109R,2251,117,117,True,True,2444,2251,15-00961,15-00961,No,yes,BA2109D,20-00258,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2110R,2305,113,113,True,True,1546,2305,14-00259,14-00259,No,yes,BA2110D,14-00259,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2113R,2088,115,115,True,True,2276,2088,15-00688,15-00688,No,yes,BA2113D,15-00688,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2116R,2192,121,121,True,True,4006,2192,16-00882,20-00422,No,yes,BA2116D,20-00402,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2121R,2356,114,114,True,True,2305,2356,15-00756,15-00756,No,yes,BA2121D,15-00756,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2122R,2026,103,103,True,True,1749,2026,14-00608,14-00608,No,yes,BA2122D,14-00608,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2124R,2310,111,111,True,True,2571,2310,16-00220,16-00220,No,yes,BA2124D,20-00014,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2132R,2140,116,116,True,True,2452,2140,15-00975,15-00975,No,yes,BA2132D,20-00537,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2133R,2383,119,119,True,True,2530,2383,16-00139,20-00065,No,yes,BA2133D,20-00191,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2134R,2417,115,115,True,True,1104,2417,13-00255,13-00255,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2135R,2547,121,121,True,True,4291,2547,16-01237,20-00509,No,yes,BA2135D,20-00546,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2139R,2342,111,111,True,True,2087,2342,15-00279,15-00279,No,yes,BA2139D,20-00179,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2148R,2128,114,114,True,True,1226,2128,13-00454,13-00454,No,yes,BA2148D,20-00116,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2155R,2402,115,115,True,True,2277,2402,15-00692,15-00692,No,yes,BA2155D,15-00692,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2156R,2017,114,114,True,True,1431,2017,14-00034,14-00034,No,yes,BA2156D,14-00034,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2160R,2216,114,114,True,True,4359,2216,17-00033,30-00594,No,yes,BA2160D,20-00473,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2162R,2220,113,113,True,True,1119,2220,13-00266,13-00266,No,yes,BA2162D,30-00807,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2168R,2297,114,114,True,True,1435,2297,14-00045,14-00045,No,yes,BA2168D,14-00045,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2171R,2321,118,118,True,True,2607,2321,16-00292,16-00292,No,yes,BA2171D,20-00019,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2172R,2398,102,102,True,True,722,2398,12-00150,12-00150,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2174R,2341,117,117,True,True,2483,2341,16-00048,16-00048,No,yes,BA2174D,16-00048,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2175R,2382,121,121,True,True,4232,2382,16-01102,20-00463,No,yes,BA2175D,20-00553,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2184R,2320,121,121,True,True,2713,2320,16-00519,20-00095,No,yes,BA2184D,20-00291,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2195R,2013,103,103,True,True,1731,2013,14-00581,14-00581,No,yes,BA2195D,14-00581,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2200R,2371,115,115,True,True,2304,2371,15-00755,15-00755,No,yes,BA2200D,15-00755,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2201R,2291,111,111,True,True,2272,2291,15-00680,15-00680,No,yes,BA2201D,15-00680,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2209R,2363,116,116,True,True,3978,2363,16-00705,20-00326,No,yes,BA2209D,20-00359,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2211R,2471,121,121,True,True,2606,2471,16-00289,16-00289,No,yes,BA2211D,20-00007,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2212R,2035,121,121,True,True,2533,2035,16-00145,16-00145,No,yes,BA2212D,20-00001,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2217R,2538,120,120,True,True,4271,2538,16-01219,20-00505,No,yes,BA2217D,20-00569,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2218R,2282,120,120,True,True,4275,2282,16-01227,20-00508,No,yes,BA2218D,20-00468,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2220R,2394,115,115,True,True,1561,2394,14-00289,14-00289,No,yes,BA2220D,14-00289,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2226R,2014,113,113,True,True,2293,2014,15-00734,15-00734,No,yes,BA2226D,15-00734,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2228R,2572,18,18,True,True,2708,2572,16-00504,20-00075,No,yes,BA2228D,20-00372,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2229R,2240,18,18,True,True,2232,2240,15-00608,15-00608,No,yes,BA2229D,15-00608,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2233R,2316,108,108,True,True,2508,2316,16-00102,16-00102,No,yes,BA2233D,16-00102,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2234R,2247,121,121,True,True,2705,2247,16-00494,20-00093,No,yes,BA2234D,20-00262,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2235R,2407,115,115,True,True,1054,2407,13-00157,13-00157,No,yes,BA2235D,20-00125,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2236R,2446,116,116,True,True,685,2446,13-00118,13-00118,No,yes,BA2236D,20-00149,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2239R,2326,115,115,True,True,1078,2326,13-00195,13-00195,No,yes,BA2239D,13-00195,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2240R,2181,106,106,True,True,2687,2181,16-00459,20-00058,No,yes,BA2240D,20-00198,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2242R,2507,10,10,True,True,2447,2507,15-00965,15-00965,No,yes,BA2242D,15-00965,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2244R,2219,117,117,True,True,2538,2219,16-01127,20-00496,No,yes,BA2244D,20-00554,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2245R,2173,116,116,True,True,1061,2173,13-00166,13-00166,No,yes,BA2245D,20-00127,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2249R,2238,114,114,True,True,2337,2238,15-00936,15-00936,No,yes,BA2249D,20-00224,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2251R,2334,108,108,True,True,2073,2334,15-00287,15-00287,No,yes,BA2251D,20-00143,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2256R,2074,119,119,True,True,2442,2074,16-00088,16-00088,No,yes,BA2256D,20-00539,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2260R,2447,106,106,True,True,1604,2447,14-00359,14-00359,No,yes,BA2260D,14-00359,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2261R,2528,121,121,True,True,3986,2528,16-00724,20-00329,No,yes,BA2261D,20-00269,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2269R,2033,121,121,True,True,4008,2033,16-00771,20-00335,No,yes,BA2269D,20-00380,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2271R,2386,113,113,True,True,2360,2386,15-00855,15-00855,No,yes,BA2271D,15-00855,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2272R,2052,119,119,True,True,2690,2052,16-00465,20-00059,No,yes,BA2272D,20-00199,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2277R,2044,119,119,True,True,2416,2044,15-00967,15-00967,No,yes,BA2277D,20-00227,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2280R,2044,113,113,True,True,2416,2044,15-00883,15-00883,No,yes,BA2280D,15-00883,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2286R,2340,113,113,True,True,923,2340,12-00423,12-00423,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2294R,2499,113,113,True,True,1375,2499,13-00615,13-00615,No,yes,BA2294D,13-00615,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2296R,2497,120,120,True,True,2630,2497,16-00351,20-00052,No,yes,BA2296D,20-00011,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2300R,2037,121,121,True,True,2632,2037,16-00354,20-00053,No,yes,BA2300D,20-00228,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2302R,2336,101,101,True,True,1656,2336,14-00448,14-00448,No,yes,BA2302D,20-00117,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2303R,2570,114,114,True,True,4325,2570,17-00025,30-00612,No,yes,BA2303D,20-00559,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2304R,2010,110,110,True,True,2241,2010,15-00633,15-00633,No,yes,BA2304D,20-00213,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2306R,2085,118,118,True,True,2694,2085,16-00474,20-00060,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2308R,2248,112,112,True,True,1286,2248,13-00545,13-00545,No,yes,BA2308D,13-00545,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2309R,2335,17,17,True,True,1786,2335,14-00672,14-00672,No,yes,BA2309D,20-00140,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2311R,2222,117,117,True,True,2496,2222,16-00067,16-00067,No,yes,BA2311D,16-00067,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2312R,2537,121,121,True,True,2595,2537,16-00273,16-00273,No,yes,BA2312D,20-00193,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2322R,2060,115,115,True,True,2281,2060,15-00702,15-00702,No,yes,BA2322D,15-00702,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2325R,2492,108,108,True,True,1409,2492,14-00023,14-00023,No,yes,BA2325D,30-00863,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2329R,2186,113,113,True,True,1233,2186,13-00468,13-00468,No,yes,BA2329D,13-00468,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2334R,2270,116,116,True,True,1353,2270,13-00578,13-00578,No,yes,BA2334D,13-00578,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2339R,2177,114,114,True,True,2437,2177,15-00942,15-00942,No,no,BA2339D,20-00226,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA2344R,2077,110,110,True,True,2225,2077,15-00593,15-00593,No,yes,BA2344D,15-00593,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2347R,2440,116,116,True,True,2747,2440,16-00701,20-00324,No,no,BA2347D,20-00208,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA2348R,2032,109,109,True,True,1924,2032,15-00043,15-00043,No,yes,BA2348D,20-00141,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2350R,2112,98,98,True,True,1708,2112,14-00537,14-00537,No,no,BA2350D,20-00139,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA2353R,2268,118,118,True,True,4317,2268,17-00077,30-00614,No,yes,BA2353D,20-00544,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2354R,2050,101,101,True,True,1763,2050,14-00643,14-00643,No,yes,BA2354D,14-00643,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2357R,2245,115,115,True,True,1184,2245,13-00393,13-00393,No,yes,BA2357D,13-00393,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2360R,2298,116,116,True,True,1049,2298,13-00149,13-00149,No,yes,BA2360D,20-00233,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2361R,2444,18,18,True,True,4196,2444,16-01005,20-00451,No,yes,BA2361D,20-00438,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2363R,2337,121,121,True,True,2503,2337,16-00226,16-00226,No,yes,BA2363D,20-00370,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2369R,2276,121,121,True,True,2581,2276,16-00249,16-00249,No,yes,BA2369D,20-00016,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2376R,2513,111,111,True,True,2295,2513,15-00717,15-00717,No,yes,BA2376D,15-00717,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2377R,2385,97,97,True,True,1693,2385,14-00504,14-00504,No,yes,BA2377D,14-00504,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2379R,2440,120,120,True,True,2747,2440,16-00822,20-00339,No,yes,BA2379D,20-00383,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2385R,2277,121,121,True,True,2740,2277,16-00564,20-00319,No,no,BA2385D,20-00266,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA2386R,2292,110,110,True,True,2254,2292,15-00653,15-00653,No,yes,BA2386D,20-00215,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2387R,2454,102,102,True,True,1723,2454,14-00567,14-00567,No,yes,BA2387D,14-00567,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2394R,2381,116,116,True,True,2423,2381,15-00903,15-00903,No,yes,BA2394D,20-00220,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2399R,2196,109,109,True,True,2473,2196,16-00027,16-00027,No,yes,BA2399D,16-00027,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2400R,2426,121,121,True,True,2593,2426,16-00269,16-00269,No,yes,BA2400D,20-00017,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2402R,2410,16,16,True,True,2462,2410,16-00004,16-00004,No,yes,BA2402D,20-00551,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2409R,2418,104,104,True,True,550,2418,12-00023,12-00023,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2412R,2260,12,12,True,True,1349,2260,13-00573,13-00573,No,yes,BA2412D,20-00132,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2413R,2248,17,17,True,True,1286,2248,13-00546,20-00073,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2414R,2307,120,120,True,True,4252,2307,16-01185,20-00499,No,yes,BA2414D,20-00464,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2417R,2333,120,120,True,True,4195,2333,16-01004,20-00450,No,yes,BA2417D,20-00386,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2421R,2195,114,114,True,True,1194,2195,13-00420,13-00420,No,yes,BA2421D,13-00420,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2425R,2532,111,111,True,True,2236,2532,15-00616,15-00616,No,yes,BA2425D,20-00212,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2440R,2263,109,109,True,True,2067,2263,15-00300,15-00300,No,yes,BA2440D,15-00300,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2441R,2250,112,112,True,True,1999,2250,15-00175,15-00175,No,yes,BA2441D,15-00175,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2442R,2549,121,121,True,True,2721,2549,16-00540,20-00317,No,yes,BA2442D,20-00229,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2446R,2429,115,115,True,True,1161,2429,13-00353,13-00353,No,yes,BA2446D,13-00353,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2449R,2081,115,115,True,True,1046,2081,13-00146,13-00146,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2450R,2284,121,121,True,True,4197,2284,16-01010,20-00453,No,yes,BA2450D,20-00388,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2452R,2157,17,17,True,True,29,2157,13-00007,13-00007,No,yes,BA2452D,40-00001,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2454R,2234,86,86,True,True,4273,2234,16-01223,20-00506,No,yes,BA2454D,20-00466,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2456R,2481,116,116,True,True,4231,2481,16-01100,20-00462,No,yes,BA2456D,20-00444,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2463R,2241,101,101,True,True,1533,2241,14-00528,20-00088,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2469R,2530,120,120,True,True,4007,2530,16-00770,20-00350,No,yes,BA2469D,20-00379,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2470R,2202,120,120,True,True,2315,2202,16-01138,20-00497,No,yes,BA2470D,20-00563,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2472R,2546,118,118,True,True,4207,2546,16-01049,20-00491,No,yes,BA2472D,20-00391,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2473R,2383,119,119,True,True,2530,2383,16-00358,20-00070,No,yes,BA2473D,40-00004,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2474R,2029,105,105,True,True,1532,2029,14-00228,14-00228,No,yes,BA2474D,14-00228,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2477R,2219,121,121,True,True,2538,2219,16-00157,16-00157,No,yes,BA2477D,20-00002,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2480R,2374,114,114,True,True,555,2374,12-00372,12-00372,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2481R,2159,16,16,True,True,1369,2159,13-00601,13-00601,No,yes,BA2481D,13-00601,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2482R,2067,113,113,True,True,1477,2067,14-00125,14-00125,No,yes,BA2482D,30-00810,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2483R,2172,115,115,True,True,2443,2172,16-00073,20-00312,No,yes,BA2483D,16-00073,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2488R,2489,113,113,True,True,928,2489,13-00226,13-00226,No,yes,BA2488D,13-00226,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2489R,2480,103,103,True,True,1787,2480,14-00670,14-00670,No,yes,BA2489D,14-00670,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2492R,2390,114,114,True,True,4043,2390,16-01017,20-00454,No,yes,BA2492D,20-00403,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2496R,2099,98,98,True,True,559,2099,12-00066,12-00066,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2497R,2517,103,103,True,True,1847,2517,14-00781,14-00781,No,yes,BA2497D,14-00781,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2499R,2003,102,102,True,True,1696,2003,14-00514,14-00514,No,yes,BA2499D,14-00514,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2500R,2120,120,120,True,True,4303,2120,16-01262,20-00511,No,yes,BA2500D,20-00566,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2501R,2031,115,115,True,True,2515,2031,16-00120,16-00120,No,yes,BA2501D,20-00188,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2502R,2328,114,114,True,True,2280,2328,15-00701,15-00701,No,yes,BA2502D,15-00701,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2507R,2377,119,119,True,True,4235,2377,16-01109,20-00493,No,yes,BA2507D,20-00446,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2511R,2567,56,56,True,True,1434,2567,14-00041,14-00041,No,yes,BA2511D,14-00041,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2512R,2257,113,113,True,True,2421,2257,15-00892,15-00892,No,yes,BA2512D,20-00395,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2514R,2409,109,109,True,True,2001,2409,15-00169,15-00169,No,yes,BA2514D,15-00169,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2515R,2533,112,112,True,True,2113,2533,15-00371,15-00371,No,yes,BA2515D,15-00371,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2516R,2500,88,88,True,True,4366,2500,17-00072,30-00613,No,yes,BA2516D,20-00558,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2520R,2400,110,110,True,True,2002,2400,15-00171,15-00171,No,yes,BA2520D,15-00171,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2521R,2433,115,115,True,True,2455,2433,15-00979,15-00979,No,yes,BA2521D,30-00872,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2523R,2225,112,112,True,True,1989,2225,14-00083,14-00083,No,yes,BA2523D,14-00083,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2524R,2134,18,18,True,True,1644,2134,14-00423,14-00423,No,yes,BA2524D,14-00423,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2525R,2543,18,18,True,True,1171,2543,13-00365,13-00365,No,yes,BA2525D,13-00365,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2532R,2323,112,112,True,True,2094,2323,15-00338,15-00338,No,yes,BA2532D,15-00338,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2540R,2176,67,67,True,True,1648,2176,14-00434,14-00434,No,yes,BA2540D,14-00434,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2541R,2484,109,109,True,True,1820,2484,14-00739,14-00739,No,yes,BA2541D,14-00739,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2546R,2259,105,105,True,True,1187,2259,13-00396,13-00396,No,yes,BA2546D,13-00396,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2559R,2329,109,109,True,True,2233,2329,15-00610,15-00610,No,yes,BA2559D,15-00610,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2563R,2493,1,1,False,False,4239,2493,16-01121,20-00495,No,yes,BA2563D,20-00447,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2570R,2367,121,121,True,True,3975,2367,16-00699,20-00323,No,yes,BA2570D,20-00268,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2575R,2043,109,109,True,True,1852,2043,14-00798,14-00798,No,yes,BA2575D,14-00798,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2577R,2566,121,121,True,True,2116,2566,16-01097,20-00461,No,yes,BA2577D,20-00552,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2583R,2175,105,105,True,True,1964,2175,15-00075,15-00075,No,yes,BA2583D,15-00075,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2584R,2422,114,114,True,True,4075,2422,16-00951,20-00449,No,yes,BA2584D,20-00410,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2588R,2441,18,18,True,True,2628,2441,16-00344,20-00069,No,yes,BA2588D,20-00010,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2589R,2064,111,111,True,True,2205,2064,15-00559,15-00559,No,yes,BA2589D,15-00559,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2590R,2131,116,116,True,True,4363,2131,17-00064,30-00575,No,yes,BA2590D,20-00474,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2592R,2070,18,18,True,True,1098,2070,14-00780,14-00780,No,yes,BA2592D,20-00171,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2593R,2461,108,108,True,True,1865,2461,14-00817,14-00817,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2594R,2554,17,17,True,True,1485,2554,14-00135,14-00135,No,yes,BA2594D,14-00135,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2597R,2290,115,115,True,True,1131,2290,13-00281,13-00281,No,yes,BA2597D,13-00281,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2603R,2314,114,114,True,True,1461,2314,14-00092,14-00092,No,yes,BA2603D,14-00092,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2618R,2498,119,119,True,True,2453,2498,15-00976,15-00976,No,yes,BA2618D,15-00976,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2620R,2150,106,106,True,True,1868,2150,14-00832,14-00832,No,yes,BA2620D,14-00832,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2621R,2347,119,119,True,True,2522,2347,16-00115,16-00115,No,yes,BA2621D,20-00187,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2623R,2049,116,116,True,True,2350,2049,15-00837,15-00837,No,yes,BA2623D,15-00837,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2629R,2486,95,95,True,True,1870,2486,14-00901,14-00901,No,yes,BA2629D,14-00901,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2631R,2369,111,111,True,True,1396,2369,13-00658,13-00658,No,yes,BA2631D,20-00161,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2634R,2047,116,116,True,True,1315,2047,13-00552,13-00552,No,yes,BA2634D,13-00552,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2636R,2576,115,115,True,True,1408,2576,14-00021,14-00021,No,yes,BA2636D,14-00021,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2639R,2368,119,119,True,True,2460,2368,16-00001,16-00001,No,yes,BA2639D,16-00001,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2645R,2230,114,114,True,True,1163,2230,13-00354,13-00354,No,yes,BA2645D,13-00354,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2646R,2535,120,120,True,True,2678,2535,16-00410,20-00057,No,yes,BA2646D,20-00287,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2649R,2097,115,115,True,True,1088,2097,13-00204,13-00204,No,yes,BA2649D,13-00204,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2651R,2160,101,101,True,True,1664,2160,14-00464,14-00464,No,yes,BA2651D,14-00464,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2656R,2553,110,110,True,True,2737,2553,13-00650,13-00650,No,yes,BA2656D,13-00650,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2658R,2218,110,110,True,True,2420,2218,15-00900,15-00900,No,yes,BA2658D,20-00219,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2659R,2057,121,121,True,True,2569,2057,16-00217,16-00217,No,yes,BA2659D,20-00004,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2660R,2170,101,101,True,True,2052,2170,15-00261,15-00261,No,yes,BA2660D,15-00261,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2662R,2393,108,108,True,True,2367,2393,15-00872,15-00872,No,yes,BA2662D,20-00124,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2663R,2519,119,119,True,True,2785,2519,16-00627,20-00322,No,yes,BA2663D,20-00358,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2667R,2286,114,114,True,True,1072,2286,13-00186,13-00186,No,yes,BA2667D,20-00128,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2670R,2456,112,112,True,True,2196,2456,15-00539,15-00539,No,yes,BA2670D,15-00539,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2674R,2301,116,116,True,True,1973,2301,15-00874,15-00874,No,yes,BA2674D,20-00218,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2675R,2133,110,110,True,True,2202,2133,15-00556,15-00556,No,yes,BA2675D,20-00148,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2676R,2008,115,115,True,True,1614,2008,14-00376,14-00376,No,yes,BA2676D,14-00376,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2677R,2186,116,116,True,True,1233,2186,13-00557,13-00557,No,yes,BA2677D,20-00173,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2694R,2552,106,106,True,True,1933,2552,15-00057,15-00057,No,yes,BA2694D,20-00162,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2695R,2409,116,116,True,True,2001,2409,15-00829,15-00829,No,yes,BA2695D,15-00829,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2697R,2168,120,120,True,True,4256,2168,16-01191,20-00500,No,yes,BA2697D,20-00557,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2701R,2419,115,115,True,True,1314,2419,13-00551,13-00551,No,yes,BA2701D,20-00254,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2704R,2255,113,113,True,True,4042,2255,16-00867,20-00420,No,yes,BA2704D,20-00401,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2707R,2313,108,108,True,True,202,2313,14-00061,14-00061,No,yes,BA2707D,30-00809,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2709R,2346,109,109,True,True,1925,2346,15-00045,15-00045,No,yes,BA2709D,15-00045,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2712R,2034,111,111,True,True,958,2034,13-00034,13-00034,No,yes,BA2712D,40-00093,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2714R,2366,110,110,True,True,2059,2366,15-00276,15-00276,No,yes,BA2714D,15-00276,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2715R,2192,18,18,True,True,4006,2192,16-00766,20-00334,No,yes,BA2715D,20-00271,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2718R,2119,103,103,True,True,1848,2119,14-00787,14-00787,No,yes,BA2718D,14-00787,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2720R,2394,103,103,True,True,1561,2394,14-00676,14-00676,No,yes,BA2720D,20-00157,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2721R,2556,118,118,True,True,3990,2556,16-00731,20-00331,No,yes,BA2721D,20-00377,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2722R,2244,107,107,True,True,1953,2244,15-00084,15-00084,No,yes,BA2722D,20-00142,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2724R,2041,94,94,True,True,2499,2041,16-00078,16-00078,No,yes,BA2724D,16-00078,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2727R,2510,118,118,True,True,1745,2510,15-00974,15-00974,No,yes,BA2727D,15-00974,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2731R,2036,115,115,True,True,1370,2036,13-00602,13-00602,No,yes,BA2731D,20-00159,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2735R,2079,103,103,True,True,1246,2079,14-00495,14-00495,No,yes,BA2735D,20-00167,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2737R,2241,115,115,True,True,1533,2241,14-00231,14-00231,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2742R,2403,112,112,True,True,1190,2403,13-00406,20-00310,No,yes,BA2742D,20-00393,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2744R,2232,113,113,True,True,2511,2232,16-00109,16-00109,No,yes,BA2744D,20-00185,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2746R,2522,118,118,True,True,2611,2522,16-00303,16-00303,No,yes,BA2746D,20-00021,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2747R,2205,105,105,True,True,1488,2205,14-00141,14-00141,No,yes,BA2747D,14-00141,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2748R,2566,112,112,True,True,2116,2566,15-00377,15-00377,No,yes,BA2748D,20-00145,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2751R,2518,114,114,True,True,825,2518,12-00294,12-00294,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2758R,2453,121,121,True,True,2119,2453,16-00548,20-00348,No,yes,BA2758D,20-00436,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2762R,2061,117,117,True,True,2594,2061,16-00271,16-00271,No,yes,BA2762D,20-00006,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2764R,2209,118,118,True,True,3976,2209,16-00702,20-00325,No,yes,BA2764D,20-00376,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2765R,2550,121,121,True,True,2697,2550,16-00479,20-00091,No,yes,BA2765D,20-00201,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2775R,2138,115,115,True,True,2461,2138,16-00003,16-00003,No,yes,BA2775D,16-00003,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2776R,2431,86,86,True,True,4274,2431,16-01225,20-00507,No,yes,BA2776D,20-00467,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2778R,2083,118,118,True,True,4030,2083,16-00815,20-00338,No,yes,BA2778D,20-00294,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2786R,2177,114,114,True,True,2437,2177,16-00010,20-00489,No,yes,BA2786D,40-00139,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2789R,2141,91,91,True,True,1929,2141,15-00051,15-00051,No,yes,BA2789D,15-00051,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2791R,2573,109,109,True,True,1866,2573,14-00831,14-00831,No,yes,BA2791D,14-00831,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2801R,2146,121,121,True,True,2621,2146,16-00332,20-00050,No,yes,BA2801D,20-00195,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2802R,2005,107,107,True,True,1051,2005,13-00150,13-00150,No,yes,BA2802D,40-00096,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2804R,2101,112,112,True,True,2195,2101,15-00534,15-00534,No,yes,BA2804D,15-00534,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2806R,2285,109,109,True,True,1969,2285,15-00123,15-00123,No,yes,BA2806D,15-00123,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2809R,2301,121,121,True,True,1973,2301,16-00315,20-00068,No,yes,BA2809D,20-00194,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2812R,2563,116,116,True,True,1451,2563,14-00126,14-00126,No,yes,BA2812D,14-00126,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2813R,2206,113,113,True,True,2597,2206,16-00278,16-00278,No,yes,BA2813D,20-00018,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2814R,2539,91,91,True,True,1394,2539,13-00655,13-00655,No,yes,BA2814D,20-00100,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2817R,2557,116,116,True,True,4038,2557,16-00831,20-00352,No,yes,BA2817D,20-00295,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2820R,2542,121,121,True,True,4039,2542,16-00836,20-00340,No,yes,BA2820D,20-00296,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2821R,2145,104,104,True,True,2501,2145,16-00094,16-00094,No,yes,BA2821D,16-00094,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2822R,2227,109,109,True,True,1481,2227,14-00127,14-00127,No,yes,BA2822D,20-00135,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2824R,2284,13,13,True,True,4197,2284,16-01103,20-00492,No,yes,BA2824D,20-00445,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2829R,2238,114,114,True,True,2337,2238,15-00811,15-00811,No,yes,BA2829D,15-00811,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2830R,2268,121,121,True,True,4317,2268,16-01270,20-00513,No,yes,BA2830D,20-00542,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2832R,2108,114,114,True,True,1285,2108,13-00544,13-00544,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2836R,2242,106,106,True,True,2053,2242,15-00269,15-00269,No,yes,BA2836D,15-00269,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2837R,2322,119,119,True,True,2500,2322,16-00077,20-00064,No,yes,BA2837D,20-00396,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2839R,2107,111,111,True,True,2135,2107,15-00417,15-00417,No,yes,BA2839D,15-00417,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2840R,2468,15,15,True,True,2664,2468,16-00392,20-00055,No,yes,BA2840D,20-00024,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2842R,2085,121,121,True,True,2694,2085,16-00538,20-00316,No,yes,BA2842D,20-00263,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2843R,2178,66,66,True,True,1843,2178,14-00774,14-00774,No,yes,BA2843D,14-00774,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2844R,2275,111,111,True,True,2033,2275,15-00248,15-00248,No,yes,BA2844D,15-00248,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2850R,2210,116,116,True,True,2477,2210,16-00031,20-00490,No,yes,BA2850D,20-00538,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2851R,2437,112,112,True,True,2339,2437,15-00813,15-00813,No,yes,BA2851D,15-00813,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2855R,2085,14,14,True,True,2694,2085,16-00710,20-00328,No,yes,BA2855D,20-00244,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2858R,2087,116,116,True,True,967,2087,13-00160,13-00160,No,yes,BA2858D,20-00234,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2861R,2015,114,114,True,True,1101,2015,13-00232,13-00232,No,yes,BA2861D,13-00232,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2865R,2271,114,114,True,True,764,2271,12-00211,12-00211,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2867R,2116,115,115,True,True,2311,2116,15-00767,15-00767,No,yes,BA2867D,15-00767,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2868R,2442,110,110,True,True,2142,2442,15-00471,15-00471,No,yes,BA2868D,15-00471,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2872R,2415,103,103,True,True,1810,2415,14-00712,14-00712,No,yes,BA2872D,14-00712,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2879R,2292,13,13,True,True,2254,2292,16-01094,20-00460,No,yes,BA2879D,20-00561,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2880R,2568,119,119,True,True,2521,2568,16-00113,16-00113,No,yes,BA2880D,20-00186,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2882R,2463,18,18,True,True,2723,2463,16-00547,20-00347,No,yes,BA2882D,20-00264,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2883R,2395,17,17,True,True,2612,2395,16-00483,20-00345,No,yes,BA2883D,20-00203,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2885R,2139,117,117,True,True,2459,2139,15-00990,15-00990,No,yes,BA2885D,15-00990,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2887R,2038,115,115,True,True,953,2038,13-00028,13-00028,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2889R,2360,106,106,True,True,2300,2360,15-00742,20-00062,No,no,BA2889D,20-00217,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA2891R,2355,120,120,True,True,2720,2355,16-00541,20-00318,No,no,BA2891D,20-00373,NexteraV1.2,no,yes,,False,False,True,False,False,False,True
+BA2893R,2455,102,102,True,True,1775,2455,14-00658,14-00658,No,yes,BA2893D,20-00155,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2901R,2529,99,99,True,True,1721,2529,14-00559,14-00559,No,yes,BA2901D,14-00559,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2903R,2161,121,121,True,True,2633,2161,16-00356,20-00416,No,yes,BA2903D,20-00196,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2904R,2450,120,120,True,True,2699,2450,16-00481,20-00092,No,yes,BA2904D,20-00202,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2909R,2509,101,101,True,True,1108,2509,13-00245,13-00245,No,yes,BA2909D,13-00245,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2910R,2261,115,115,True,True,1224,2261,13-00450,13-00450,No,yes,BA2910D,13-00450,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2914R,2508,11,11,True,True,4299,2508,16-01254,20-00510,No,yes,BA2914D,20-00469,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2921R,2466,113,113,True,True,1045,2466,13-00145,13-00145,No,yes,BA2921D,40-00003,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2922R,2269,18,18,True,True,50,2269,12-00426,12-00426,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2923R,2545,115,115,True,True,799,2545,12-00258,12-00258,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2924R,2475,111,111,True,True,4324,2475,17-00021,30-00593,No,yes,BA2924D,20-00568,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2928R,2490,91,91,True,True,1655,2490,14-00447,14-00447,No,yes,BA2928D,30-00812,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA2930R,2453,18,18,True,True,2119,2453,16-00733,20-00349,No,yes,BA2930D,20-00378,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2932R,2069,103,103,True,True,2028,2069,15-00237,15-00237,No,yes,BA2932D,15-00237,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2937R,2212,116,116,True,True,1341,2212,13-00558,13-00558,No,yes,BA2937D,13-00558,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2939R,2055,115,115,True,True,1153,2055,14-00044,14-00044,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2944R,2577,7,7,True,True,2307,2577,15-00763,15-00763,No,yes,BA2944D,15-00763,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2947R,2506,103,103,True,True,1117,2506,13-00260,13-00260,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA2950R,2018,114,114,True,True,2425,2018,15-00909,15-00909,No,yes,BA2950D,20-00221,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2951R,2228,121,121,True,True,4029,2228,16-00818,20-00418,No,yes,BA2951D,20-00398,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2952R,2114,112,112,True,True,2079,2114,15-00296,15-00296,No,yes,BA2952D,15-00296,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2953R,2485,114,114,True,True,1257,2485,13-00593,13-00593,No,yes,BA2953D,20-00133,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2955R,2039,16,16,True,True,2279,2039,15-00693,15-00693,No,yes,BA2955D,15-00693,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2956R,2123,99,99,True,True,1519,2123,14-00193,14-00193,No,yes,BA2956D,20-00174,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2962R,2558,100,100,True,True,1730,2558,14-00578,14-00578,No,yes,BA2962D,14-00578,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2970R,2327,110,110,True,True,2127,2327,15-00383,15-00383,No,yes,BA2970D,15-00383,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2971R,2086,120,120,True,True,4380,2086,17-00094,30-00616,No,yes,BA2971D,20-00571,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2972R,2111,113,113,True,True,2322,2111,15-00786,15-00786,No,yes,BA2972D,15-00786,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2976R,2494,95,95,True,True,2251,2494,15-00650,15-00650,No,yes,BA2976D,20-00214,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2978R,2411,114,114,True,True,2333,2411,15-00807,15-00807,No,yes,BA2978D,15-00807,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2981R,2156,116,116,True,True,2426,2156,15-00912,15-00912,No,yes,BA2981D,20-00222,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2984R,2520,119,119,True,True,4248,2520,16-01151,20-00498,No,yes,BA2984D,20-00541,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2989R,2332,121,121,True,True,3979,2332,16-00708,20-00327,No,yes,BA2989D,20-00242,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2992R,2348,114,114,True,True,1558,2348,14-00279,14-00279,No,yes,BA2992D,14-00279,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2994R,2284,121,121,True,True,4197,2284,16-01061,20-00456,No,yes,BA2994D,20-00392,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2995R,2281,113,113,True,True,1248,2281,13-00500,13-00500,No,yes,BA2995D,13-00500,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA2999R,2117,84,84,True,True,4260,2117,16-01201,20-00502,No,yes,BA2999D,20-00567,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3001R,2344,118,118,True,True,2490,2344,16-00056,16-00056,No,yes,BA3001D,16-00056,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3002R,2172,112,112,True,True,2443,2172,16-00118,16-00118,No,yes,BA3002D,16-00118,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3004R,2420,114,114,True,True,2362,2420,15-00858,15-00858,No,yes,BA3004D,15-00858,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3006R,2239,102,102,True,True,1060,2239,13-00165,13-00165,No,yes,BA3006D,13-00165,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3008R,2404,108,108,True,True,1854,2404,14-00800,14-00800,No,no,BA3008D,20-00122,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3009R,2213,121,121,True,True,2715,2213,16-00525,20-00076,No,yes,BA3009D,20-00357,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3010R,2478,113,113,True,True,2364,2478,15-00870,15-00870,No,yes,BA3010D,15-00870,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3011R,2236,104,104,True,True,2144,2236,15-00470,15-00470,No,yes,BA3011D,20-00147,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3025R,2262,21,21,True,True,1981,2262,15-00147,15-00147,No,yes,BA3025D,20-00180,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3027R,2324,110,110,True,True,1992,2324,15-00275,15-00275,No,yes,BA3027D,20-00166,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3030R,2046,121,121,True,True,2626,2046,16-00339,20-00051,No,yes,BA3030D,20-00009,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3036R,2372,120,120,True,True,4379,2372,17-00093,30-00637,No,yes,BA3036D,20-00475,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3037R,2391,101,101,True,True,635,2391,12-00051,12-00051,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA3038R,2278,114,114,True,True,1058,2278,13-00163,13-00163,No,yes,BA3038D,20-00126,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3040R,2183,119,119,True,True,2498,2183,16-00075,16-00075,No,yes,BA3040D,16-00075,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3042R,2580,115,115,True,True,757,2580,13-00537,13-00537,No,no,BA3042D,20-00156,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3049R,2582,109,109,True,True,1855,2582,14-00801,14-00801,No,no,BA3049D,14-00801,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3053R,2584,112,112,True,True,2075,2584,15-00309,15-00309,No,no,BA3053D,20-00168,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3064R,2589,114,114,True,True,2308,2589,15-00764,15-00764,No,no,BA3064D,15-00764,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3067R,2591,117,117,True,True,2685,2591,16-00466,20-00314,No,no,BA3067D,20-00405,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3068R,2591,18,18,True,True,2685,2591,16-00533,20-00096,No,no,BA3068D,20-00560,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3070R,2592,18,18,True,True,2695,2592,16-00477,20-00090,No,no,BA3070D,20-00200,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3071R,2592,120,120,True,True,2695,2592,16-00611,20-00321,No,no,BA3071D,20-00231,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3072R,2592,115,115,True,True,2695,2592,16-00883,20-00423,No,no,BA3072D,20-00384,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3073R,2476,16,16,True,True,17,2476,14-00640,14-00640,No,no,,,,,yes,,False,False,True,False,False,False,True
+BA3075R,2522,10,10,True,True,2611,2522,16-01118,20-00494,No,no,BA3075D,20-00550,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3076R,2309,121,121,True,True,2704,2309,16-00765,20-00333,No,no,BA3076D,20-00260,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3077R,2309,119,119,True,True,2704,2309,16-00886,20-00448,No,no,BA3077D,20-00385,NexteraV1.2,yes,yes,,False,False,True,False,False,False,True
+BA3078R,2737,119,119,True,True,4967,2737,18-00226,40-00983,No,yes,BA3078D,40-00125,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3079R,2830,117,117,True,True,4082,2830,16-00980,40-01028,No,yes,BA3079D,40-00141,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3083R,2692,121,121,True,True,5024,2692,18-00327,40-01014,No,yes,BA3083D,40-00131,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3084R,2694,117,117,True,True,4659,2694,17-00761,30-00750,No,yes,BA3084D,40-00102,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3087R,2693,117,117,True,True,5007,2693,18-00290,40-00986,No,yes,BA3087D,40-00077,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3089R,2219,117,117,True,True,2538,2219,17-00442,30-00589,No,yes,BA3089D,30-00830,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3094R,2660,121,121,True,True,4712,2660,17-00901,30-00785,No,yes,BA3094D,30-00851,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3095R,2626,8,8,True,True,4453,2626,17-00276,30-00600,No,yes,BA3095D,30-00662,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3098R,2630,119,119,True,True,4470,2630,17-00325,30-00626,No,yes,BA3098D,30-00822,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3099R,2224,117,117,True,True,4201,2224,17-00963,40-00947,No,yes,BA3099D,40-00108,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3109R,2835,12,12,True,True,4514,2835,17-00443,30-00630,No,yes,BA3109D,40-00012,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3110R,2713,114,114,True,True,4567,2713,17-00536,30-00745,No,yes,BA3110D,30-00677,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3114R,2631,116,116,True,True,4513,2631,17-00444,30-00590,No,yes,BA3114D,30-00831,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3117R,2629,116,116,True,True,5021,2629,18-00320,40-00988,No,yes,BA3117D,40-00083,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3118R,2709,109,109,True,True,4389,2709,17-00111,30-00595,No,yes,BA3118D,30-00718,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3119R,2778,115,115,True,True,5080,2778,19-00025,40-01015,No,yes,BA3119D,40-00087,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3126R,2686,116,116,True,True,4491,2686,17-00438,30-00642,No,yes,BA3126D,30-00827,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3128R,2596,117,117,True,True,4532,2596,17-00463,30-00633,No,yes,BA3128D,30-00671,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3130R,2610,119,119,True,True,5158,2610,19-00179,40-01043,No,yes,BA3130D,40-00156,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3133R,2747,119,119,True,True,4428,2747,17-00210,30-00579,No,yes,BA3133D,30-00721,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3135R,2733,111,111,True,True,4464,2733,17-00313,30-00625,No,yes,BA3135D,30-00820,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3136R,2649,5,5,True,True,4999,2649,18-00279,40-00964,No,yes,BA3136D,40-00074,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3137R,2759,121,121,True,True,5194,2759,19-00261,40-01051,No,yes,BA3137D,40-00162,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3138R,2619,122,122,True,True,5061,2619,19-00027,40-00993,No,yes,BA3138D,40-00135,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3139R,2618,116,116,True,True,4057,2618,18-00048,40-00952,No,yes,BA3139D,40-00115,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3141R,2831,10,10,True,True,4761,2831,17-01020,40-00996,No,yes,BA3141D,40-00109,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3142R,2612,9,9,True,True,4775,2612,17-01047,40-00948,No,yes,BA3142D,40-00019,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3145R,2523,118,118,True,True,1813,2523,17-00641,30-00767,No,yes,BA3145D,30-00839,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3146R,2776,122,122,True,True,5148,2776,19-00154,40-01041,No,yes,BA3146D,40-00152,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3152R,2758,113,113,True,True,4450,2758,17-00264,30-00584,No,yes,BA3152D,30-00661,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3153R,2664,116,116,True,True,4037,2664,16-00834,40-00945,No,yes,BA3153D,40-00005,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3154R,2768,111,111,True,True,4635,2768,17-00694,30-00748,No,yes,BA3154D,30-00848,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3157R,2614,118,118,True,True,4544,2614,17-00485,30-00643,No,yes,BA3157D,30-00674,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3158R,2646,115,115,True,True,4631,2646,17-00687,30-00771,No,yes,BA3158D,30-00846,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3162R,2740,119,119,True,True,4641,2740,17-00741,30-00773,No,yes,BA3162D,30-00880,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3163R,2638,118,118,True,True,4629,2638,17-00685,30-00770,No,yes,BA3163D,30-00845,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3164R,2194,120,120,True,True,4240,2194,17-00215,30-00640,No,yes,BA3164D,40-00008,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3167R,2704,116,116,True,True,4557,2704,17-00514,30-00743,No,yes,BA3167D,30-00876,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3169R,2662,113,113,True,True,4664,2662,17-00770,30-00774,No,yes,BA3169D,30-00884,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3171R,2719,119,119,True,True,4535,2719,17-00467,30-00634,No,yes,BA3171D,30-00875,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3174R,2652,115,115,True,True,4479,2652,17-00346,30-00588,No,yes,BA3174D,30-00866,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3175R,2783,120,120,True,True,4873,2783,18-00361,40-01029,No,yes,BA3175D,40-00144,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3176R,2765,10,10,True,True,4986,2765,18-00253,40-01010,No,yes,BA3176D,40-00069,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3177R,2793,121,121,True,True,4953,2793,18-00206,40-01007,No,yes,BA3177D,40-00063,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3181R,2667,115,115,True,True,4679,2667,17-00838,30-00755,No,yes,BA3181D,40-00013,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3182R,2804,121,121,True,True,4961,2804,18-00218,40-00981,No,yes,BA3182D,40-00123,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3183R,2798,120,120,True,True,4864,2798,18-00039,40-00975,No,yes,BA3183D,40-00034,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3185R,2769,112,112,True,True,4709,2769,17-00896,40-01018,No,yes,BA3185D,30-00900,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3186R,2743,117,117,True,True,4701,2743,17-00878,30-00781,No,yes,BA3186D,30-00849,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3187R,2823,119,119,True,True,4468,2823,17-00322,30-00585,No,yes,BA3187D,30-00865,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3189R,2676,120,120,True,True,4841,2676,17-01117,40-01022,No,yes,BA3189D,40-00112,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3190R,2726,124,124,True,True,5000,2726,18-00280,40-01013,No,yes,BA3190D,40-00130,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3191R,2700,114,114,True,True,4684,2700,17-00848,30-00756,No,yes,BA3191D,40-00014,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3192R,2475,120,120,True,True,4324,2475,17-00281,30-00601,No,yes,BA3192D,40-00009,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3195R,2827,119,119,True,True,4364,2827,17-00066,30-00576,No,yes,BA3195D,30-00651,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3197R,2738,106,106,True,True,4685,2738,17-00849,30-00777,No,yes,BA3197D,40-00106,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3199R,2724,116,116,True,True,4911,2724,18-00131,40-00980,No,yes,BA3199D,40-00054,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3200R,2665,116,116,True,True,5119,2665,19-00107,40-01039,No,yes,BA3200D,40-00150,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3203R,2767,120,120,True,True,4475,2767,17-00337,30-00627,No,yes,BA3203D,30-00824,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3206R,2668,87,87,True,True,4390,2668,17-00113,30-00617,No,yes,BA3206D,30-00653,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3207R,2641,112,112,True,True,4821,2641,17-01083,40-01000,No,yes,BA3207D,40-00111,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3208R,2620,120,120,True,True,5109,2620,19-00084,40-01038,No,yes,BA3208D,40-00146,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3210R,2644,119,119,True,True,4542,2644,17-00482,30-00761,No,yes,BA3210D,30-00673,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3211R,2697,87,87,True,True,5149,2697,19-00156,40-01033,No,yes,BA3211D,40-00153,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3212R,2727,120,120,True,True,4443,2727,17-00252,30-00583,No,yes,BA3212D,30-00864,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3213R,2817,120,120,True,True,4890,2817,18-00082,40-00977,No,yes,BA3213D,40-00044,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3214R,2820,122,122,True,True,4732,2820,17-00933,40-00995,No,yes,BA3214D,40-00016,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3216R,2632,111,111,True,True,4722,2632,17-00915,30-00787,No,yes,BA3216D,30-00871,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3217R,2624,109,109,True,True,4395,2624,17-00123,30-00618,No,yes,BA3217D,30-00654,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3219R,2731,118,118,True,True,5082,2731,19-00029,40-00967,No,yes,BA3219D,40-00089,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3222R,2617,118,118,True,True,4548,2617,18-00043,40-00951,No,yes,BA3222D,40-00036,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3225R,2658,113,113,True,True,4859,2658,18-00029,40-01025,No,yes,BA3225D,40-00033,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3226R,2734,117,117,True,True,4573,2734,17-00551,30-00763,No,yes,BA3226D,30-00838,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3227R,2650,107,107,True,True,4934,2650,18-00179,40-01048,No,yes,BA3227D,40-00142,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3228R,2717,122,122,True,True,4887,2717,18-00077,40-00954,No,yes,BA3228D,40-00116,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3229R,2619,120,120,True,True,5061,2619,18-00408,40-00991,No,yes,BA3229D,40-00132,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3230R,2777,48,48,True,True,1357,2777,13-00584,40-01032,No,yes,BA3230D,40-00137,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3232R,2714,119,119,True,True,4592,2714,17-00613,30-00765,No,yes,BA3232D,30-00679,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3234R,2688,8,8,True,True,5002,2688,18-00283,40-00965,No,yes,BA3234D,40-00076,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3235R,2194,118,118,True,True,4240,2194,17-00436,30-00641,No,yes,BA3235D,30-00826,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3237R,2760,10,10,True,True,5153,2760,19-00165,40-01042,No,yes,BA3237D,40-00155,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3240R,2711,115,115,True,True,4770,2711,17-01038,40-00999,No,yes,BA3240D,30-00906,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3242R,2805,122,122,True,True,5013,2805,19-00332,40-01045,No,yes,BA3242D,40-00169,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3243R,2683,101,101,True,True,1147,2683,13-00318,20-00081,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA3245R,2829,11,11,True,True,4517,2829,17-00452,30-00632,No,yes,BA3245D,30-00670,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3249R,2774,116,116,True,True,5213,2774,19-00315,40-01044,No,yes,BA3249D,40-00167,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3250R,2718,119,119,True,True,4951,2718,18-00204,40-00959,No,yes,BA3250D,40-00062,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3251R,2815,119,119,True,True,4456,2815,17-00287,30-00623,No,yes,BA3251D,30-00664,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3255R,2725,10,10,True,True,4666,2725,17-00776,30-00792,No,yes,BA3255D,30-00886,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3258R,2739,118,118,True,True,4989,2739,18-00260,40-01011,No,yes,BA3258D,40-00127,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3260R,2806,124,124,True,True,4962,2806,18-00219,40-00982,No,yes,BA3260D,40-00065,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3261R,2633,119,119,True,True,4472,2633,17-00328,30-00587,No,yes,BA3261D,30-00668,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3264R,2603,122,122,True,True,4849,2603,18-00007,40-01023,No,yes,BA3264D,40-00113,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3266R,2672,118,118,True,True,5032,2672,18-00341,40-00989,No,yes,BA3266D,40-00085,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3268R,2773,124,124,True,True,5053,2773,18-00390,40-00990,No,yes,BA3268D,40-00086,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3270R,2814,122,122,True,True,4896,2814,18-00101,40-00978,No,yes,BA3270D,40-00117,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3271R,2792,118,118,True,True,4449,2792,17-00262,30-00622,No,yes,BA3271D,30-00660,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3273R,2729,97,97,True,True,1765,2729,14-00644,40-01017,No,yes,BA3273D,40-00097,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3275R,2639,118,118,True,True,4998,2639,18-00278,40-01012,No,yes,BA3275D,40-00129,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3277R,2818,117,117,True,True,4539,2818,17-00478,30-00591,No,yes,BA3277D,30-00672,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3283R,2723,121,121,True,True,4992,2723,18-00269,40-00985,No,yes,BA3283D,40-00128,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3285R,2618,117,117,True,True,4057,2618,18-00149,40-00957,No,yes,BA3285D,40-00059,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3286R,2645,120,120,True,True,4442,2645,17-00248,30-00621,No,yes,BA3286D,30-00658,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3289R,2677,118,118,True,True,4603,2677,17-00634,30-00766,No,yes,BA3289D,30-00878,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3290R,2753,121,121,True,True,4820,2753,17-01081,40-00973,No,yes,BA3290D,40-00021,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3293R,2685,120,120,True,True,4944,2685,18-00192,40-01026,No,yes,BA3293D,40-00121,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3295R,2763,123,123,True,True,4991,2763,18-00267,40-00962,No,yes,BA3295D,40-00071,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3296R,2684,8,8,True,True,1632,2684,17-01098,40-01001,No,yes,BA3296D,40-00023,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3297R,2657,117,117,True,True,4930,2657,18-00173,40-01005,No,yes,BA3297D,40-00060,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3299R,2608,116,116,True,True,4482,2608,17-00360,30-00607,No,yes,BA3299D,30-00825,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3300R,2595,124,124,True,True,5205,2595,19-00290,40-01034,No,yes,BA3300D,40-00164,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3302R,2805,124,124,True,True,5013,2805,18-00305,40-00966,No,yes,BA3302D,40-00081,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3305R,2634,121,121,True,True,4837,2634,17-01106,40-01021,No,yes,BA3305D,40-00026,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3306R,2811,119,119,True,True,4406,2811,17-00177,30-00577,No,yes,BA3306D,30-00656,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3308R,2772,110,110,True,True,4692,2772,17-00867,30-00780,No,yes,BA3308D,30-00893,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3310R,2716,118,118,True,True,5111,2716,19-00092,40-01049,No,yes,BA3310D,40-00148,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3311R,2720,102,102,True,True,4872,2720,18-00055,40-00953,No,yes,BA3311D,40-00039,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3312R,2703,122,122,True,True,5078,2703,19-00019,40-01027,No,yes,BA3312D,40-00134,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3315R,2812,4,4,True,True,4954,2812,18-00208,40-01008,No,yes,BA3315D,40-00064,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3317R,2366,114,114,True,True,2059,2366,17-00350,30-00606,No,yes,BA3317D,40-00011,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3318R,2593,85,85,True,True,4718,2593,17-00908,30-00786,No,yes,BA3318D,30-00901,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3319R,2707,117,117,True,True,4763,2707,17-01023,40-01019,No,yes,BA3319D,40-00018,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3324R,2625,119,119,True,True,4898,2625,18-00105,40-00955,No,yes,BA3324D,40-00118,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3325R,2782,88,88,True,True,5138,2782,19-00137,40-01040,No,yes,BA3325D,40-00151,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3326R,2797,118,118,True,True,4912,2797,18-00135,40-01004,No,yes,BA3326D,40-00056,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3328R,2741,121,121,True,True,4765,2741,17-01024,40-01020,No,yes,BA3328D,30-00905,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3329R,2715,10,10,True,True,4851,2715,18-00012,40-01024,No,yes,BA3329D,40-00114,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3332R,2748,116,116,True,True,4726,2748,17-00926,40-00968,No,yes,BA3332D,40-00015,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3333R,2746,122,122,True,True,4782,2746,17-01054,40-00949,No,yes,BA3333D,30-00907,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3334R,2640,118,118,True,True,4703,2640,17-00881,30-00782,No,yes,BA3334D,30-00897,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3335R,2602,6,6,True,True,4910,2602,18-00129,40-01003,No,yes,BA3335D,40-00052,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3339R,2742,9,9,True,True,4778,2742,17-01036,40-00998,No,yes,BA3339D,40-00110,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3341R,2628,114,114,True,True,4682,2628,17-00843,30-00776,No,yes,BA3341D,30-00888,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3345R,2775,117,117,True,True,4675,2775,17-00781,30-00753,No,yes,BA3345D,40-00103,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3347R,2708,112,112,True,True,4487,2708,17-00423,30-00608,No,yes,BA3347D,30-00669,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3351R,2623,122,122,True,True,5096,2623,19-00062,40-00994,No,yes,BA3351D,40-00090,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3352R,2699,119,119,True,True,4654,2699,17-00755,30-00791,No,yes,BA3352D,30-00881,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3353R,2696,115,115,True,True,5065,2696,18-00414,40-00992,No,yes,BA3353D,40-00133,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3357R,2788,123,123,True,True,5104,2788,19-00051,40-00970,No,yes,BA3357D,40-00136,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3362R,2655,120,120,True,True,4461,2655,17-00300,30-00624,No,yes,BA3362D,30-00722,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3367R,2730,121,121,True,True,4854,2730,18-00016,40-00974,No,yes,BA3367D,40-00032,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3369R,2621,122,122,True,True,4965,2621,18-00223,40-00960,No,yes,BA3369D,40-00124,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3373R,2680,117,117,True,True,4762,2680,17-01021,40-00997,No,yes,BA3373D,30-00904,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3374R,2617,118,118,True,True,4548,2617,17-00499,30-00741,No,yes,BA3374D,30-00835,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3375R,2749,85,85,True,True,5212,2749,19-00313,40-01030,No,yes,BA3375D,40-00165,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3376R,2781,87,87,True,True,5169,2781,19-00200,40-01050,No,yes,BA3376D,40-00158,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3379R,2606,113,113,True,True,939,2606,13-00016,40-01016,No,yes,BA3379D,40-00092,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3380R,2766,117,117,True,True,4511,2766,17-00441,30-00629,No,yes,BA3380D,30-00829,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3381R,2754,122,122,True,True,4785,2754,17-01060,40-00972,No,yes,BA3381D,40-00020,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3384R,2736,119,119,True,True,4624,2736,17-00678,30-00790,No,yes,BA3384D,30-00843,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3385R,2594,117,117,True,True,5218,2594,19-00327,40-01031,No,yes,BA3385D,40-00168,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3386R,2654,124,124,True,True,4972,2654,18-00230,40-00961,No,yes,BA3386D,40-00067,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3388R,2619,120,120,True,True,5061,2619,19-00035,40-01037,No,yes,BA3388D,40-00145,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3390R,2744,117,117,True,True,4993,2744,18-00270,40-00963,No,yes,BA3390D,40-00073,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3394R,2653,119,119,True,True,4937,2653,18-00184,40-01006,No,yes,BA3394D,40-00119,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3395R,2771,17,17,True,True,896,2771,13-00138,13-00138,No,yes,,,,,yes,,True,False,True,False,True,True,True
+BA3397R,2674,121,121,True,True,4871,2674,18-00053,40-00969,No,yes,BA3397D,40-00037,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3399R,2643,117,117,True,True,4613,2643,17-00656,30-00768,No,yes,BA3399D,30-00727,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3400R,2292,120,120,True,True,2254,2292,17-00304,30-00602,No,yes,BA3400D,30-00819,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3403R,2617,117,117,True,True,4548,2617,17-00831,40-00946,No,yes,BA3403D,40-00104,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3406R,2796,113,113,True,True,4691,2796,17-00862,30-00757,No,yes,BA3406D,30-00892,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3407R,2691,17,17,True,True,2625,2691,16-00458,20-00071,No,yes,BA3407D,20-00197,NexteraV1.2,yes,yes,,True,False,True,False,True,True,True
+BA3411R,2615,119,119,True,True,4421,2615,17-00195,30-00598,No,yes,BA3411D,30-00720,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3412R,2833,122,122,True,True,4943,2833,18-00190,40-00958,No,yes,BA3412D,40-00120,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3415R,2825,113,113,True,True,4894,2825,18-00103,40-00979,No,yes,BA3415D,40-00047,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3416R,2607,114,114,True,True,5235,2607,19-00369,40-01035,No,yes,BA3416D,40-00172,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3417R,2600,115,115,True,True,4853,2600,18-00014,40-00950,No,yes,BA3417D,40-00030,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3418R,2824,115,115,True,True,4515,2824,17-00446,30-00631,No,yes,BA3418D,30-00832,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3421R,2659,116,116,True,True,4575,2659,17-00556,30-00764,No,yes,BA3421D,30-00877,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3422R,2636,121,121,True,True,4885,2636,18-00073,40-00976,No,yes,BA3422D,40-00042,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3423R,2605,115,115,True,True,4533,2605,17-00464,30-00610,No,yes,BA3423D,30-00833,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3431R,2647,113,113,True,True,4678,2647,17-00834,30-00754,No,yes,BA3431D,40-00105,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3433R,2681,119,119,True,True,4545,2681,17-00491,30-00635,No,yes,BA3433D,30-00725,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3434R,2651,122,122,True,True,4838,2651,17-01110,40-01002,No,yes,BA3434D,40-00028,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3436R,2755,10,10,True,True,4633,2755,17-00690,30-00772,No,yes,BA3436D,30-00847,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3438R,2834,118,118,True,True,4673,2834,17-00779,30-00752,No,yes,BA3438D,30-00887,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3445R,2786,116,116,True,True,4977,2786,18-00238,40-00984,No,yes,BA3445D,40-00126,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3446R,2739,118,118,True,True,4989,2739,19-00334,40-01046,No,yes,BA3446D,40-00170,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3448R,2752,9,9,True,True,4688,2752,17-00851,30-00778,No,yes,BA3448D,30-00890,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3449R,2609,113,113,True,True,4627,2609,17-00676,30-00769,No,yes,BA3449D,30-00842,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3451R,2780,107,107,True,True,4438,2780,17-00230,30-00582,No,yes,BA3451D,30-00818,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3452R,2835,124,124,True,True,4514,2835,18-00251,40-01009,No,yes,BA3452D,40-00068,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True
+BA3454R,2679,117,117,True,True,5010,2679,18-00298,40-00987,No,yes,BA3454D,40-00079,Nimblegen Custom Capture,yes,yes,,True,False,True,False,True,True,True

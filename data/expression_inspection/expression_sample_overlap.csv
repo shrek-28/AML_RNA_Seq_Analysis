@@ -1,0 +1,8 @@
+metric,value
+expression_columns,710
+response_rnaseq_samples,542
+mapping_dbgap_rnaseq_ids,735
+mapping_rna_seq_ids,735
+expression_vs_response_overlap,520
+expression_vs_mapping_dbgap_overlap,707
+expression_vs_mapping_rna_seq_overlap,0

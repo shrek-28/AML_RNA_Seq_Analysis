@@ -1,0 +1,7 @@
+metric,value
+total_records,63395
+converged_records,63381
+increasing_curves,8468
+decreasing_curves,54913
+increasing_curves_with_valid_ic50,8468
+increasing_curves_with_valid_auc,8468

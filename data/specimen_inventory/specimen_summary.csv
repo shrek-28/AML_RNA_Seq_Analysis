@@ -1,0 +1,10 @@
+metric,count
+Total response records,63395
+Unique subjects,569
+Unique DNA-seq samples,603
+Unique RNA-seq samples,542
+Missing subject IDs,0
+Missing DNA-seq sample IDs,2652
+Missing RNA-seq sample IDs,7714
+Unique subject-RNA-seq pairs,630
+Unique RNA-seq sample-inhibitor pairs,55847

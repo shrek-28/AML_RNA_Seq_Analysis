@@ -1,0 +1,8 @@
+availability,specimen_count,percentage
+clinical_metadata_available,671,100.0
+normalised_expression_available,671,100.0
+raw_counts_available,671,100.0
+ic50_response_available,519,77.35
+auc_response_available,519,77.35
+aml_ic50_analysis_candidate,505,75.26
+aml_auc_analysis_candidate,505,75.26

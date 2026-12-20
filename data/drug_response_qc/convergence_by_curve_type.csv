@@ -1,0 +1,4 @@
+curve_type,converged_clean,record_count,percentage_within_curve_type
+decreasing,False,14,0.03
+decreasing,True,54913,99.97
+increasing,True,8468,100.0

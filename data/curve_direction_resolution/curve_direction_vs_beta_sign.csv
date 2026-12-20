@@ -1,0 +1,4 @@
+curve_type,negative,positive,zero,All
+decreasing,54911,0,2,54913
+increasing,0,8468,0,8468
+All,54911,8468,2,63381

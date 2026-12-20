@@ -1,0 +1,2 @@
+patientId,dbgap_subject_id,labId,dbgap_rnaseq_sample,rna_seq_id,rna_control,rna_include_in_analysis,dbgap_dnaseq_sample,dna_seq_id,dna_capture_type,dna_include_in_analysis,analysisDrug,control_category,rna_include_in_analysis_bool,is_healthy_control,is_non_control,is_unclassified,present_in_expression,aml_analysis_eligible
+4356,2443,17-00056,BA2686R,20-00519,Healthy Individual BM MNC,no,,,,,,Healthy Individual BM MNC,False,True,False,False,False,False

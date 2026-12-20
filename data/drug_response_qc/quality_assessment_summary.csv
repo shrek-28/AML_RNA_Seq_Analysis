@@ -1,0 +1,10 @@
+category,record_count,percentage
+total_records,63395,100.0
+converged_records,63381,99.98
+non_converged_records,14,0.02
+missing_convergence_status,0,0.0
+records_with_ic50,63395,100.0
+records_with_auc,63395,100.0
+boundary_limited_records,32015,50.5
+ic50_outside_tested_range,2755,4.35
+potentially_unreliable_ic50,32027,50.52

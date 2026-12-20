@@ -1,0 +1,11 @@
+variant_classification,record_count
+missense_variant,6149
+frameshift_variant,750
+stop_gained,555
+inframe_deletion,268
+splice_acceptor_variant,157
+splice_donor_variant,146
+inframe_insertion,40
+start_lost,8
+protein_altering_variant,6
+stop_lost,6

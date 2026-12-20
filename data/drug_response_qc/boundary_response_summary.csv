@@ -1,0 +1,5 @@
+variable,value,record_count,percentage
+all_gt_50,False,34637,54.64
+all_gt_50,True,28758,45.36
+all_lt_50,False,60138,94.86
+all_lt_50,True,3257,5.14

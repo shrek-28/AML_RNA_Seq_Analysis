@@ -1,0 +1,12 @@
+endpoint,category,count
+IC50,input_records,63395
+IC50,eligible_records,52701
+IC50,excluded_records,10694
+IC50,non_decreasing_curve,8468
+IC50,ic50_outside_tested_range,2755
+IC50,non_converged,14
+AUC,input_records,63395
+AUC,eligible_records,54913
+AUC,excluded_records,8482
+AUC,non_decreasing_curve,8468
+AUC,non_converged,14

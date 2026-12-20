@@ -1,0 +1,8 @@
+metric,value
+number_of_rows,63677
+number_of_columns,710
+duplicate_gene_ids,0
+duplicate_sample_columns,0
+missing_gene_ids,0
+missing_values,23066
+numeric_columns,707

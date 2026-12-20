@@ -1,0 +1,9 @@
+metric,value
+total_specimens,671
+specimens_with_mutation_records,615
+specimens_without_mutation_records,56
+aml_related_specimens,654
+aml_related_with_mutation_records,599
+aml_related_without_mutation_records,55
+matched_variant_records,8085
+unresolved_variant_records,3636

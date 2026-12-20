@@ -1,0 +1,11 @@
+stable_id,display_label,description,biotype,BA2392R,BA2611R,BA2506R,BA2430R,BA2448R,BA2730R,BA2845R
+ENSG00000000003,TSPAN6,tetraspanin 6 [Source:HGNC Symbol;Acc:11858],protein_coding,80,58,110,89,76,75,111
+ENSG00000000005,TNMD,tenomodulin [Source:HGNC Symbol;Acc:17757],protein_coding,0,0,0,0,0,0,0
+ENSG00000000419,DPM1,"dolichyl-phosphate mannosyltransferase polypeptide 1, catalytic subunit [Source:HGNC Symbol;Acc:3005]",protein_coding,1000,520,1092,831,762,645,1811
+ENSG00000000457,SCYL3,SCY1-like 3 (S. cerevisiae) [Source:HGNC Symbol;Acc:19285],protein_coding,621,364,805,531,566,448,1060
+ENSG00000000460,C1orf112,chromosome 1 open reading frame 112 [Source:HGNC Symbol;Acc:25565],protein_coding,789,522,1007,791,706,601,1263
+ENSG00000000938,FGR,feline Gardner-Rasheed sarcoma viral oncogene homolog [Source:HGNC Symbol;Acc:3697],protein_coding,565,295,633,458,468,405,912
+ENSG00000000971,CFH,complement factor H [Source:HGNC Symbol;Acc:4883],protein_coding,375,202,457,323,299,260,572
+ENSG00000001036,FUCA2,"fucosidase, alpha-L- 2, plasma [Source:HGNC Symbol;Acc:4008]",protein_coding,1127,662,1347,957,952,769,1883
+ENSG00000001084,GCLC,"glutamate-cysteine ligase, catalytic subunit [Source:HGNC Symbol;Acc:4311]",protein_coding,2669,1597,3496,2417,2331,1988,4482
+ENSG00000001167,NFYA,"nuclear transcription factor Y, alpha [Source:HGNC Symbol;Acc:7804]",protein_coding,3080,1759,3726,2650,2578,2122,5285

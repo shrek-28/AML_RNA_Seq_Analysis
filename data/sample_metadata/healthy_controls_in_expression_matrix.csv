@@ -1,0 +1,37 @@
+patientId,dbgap_subject_id,labId,dbgap_rnaseq_sample,rna_seq_id,rna_control,rna_include_in_analysis,dbgap_dnaseq_sample,dna_seq_id,dna_capture_type,dna_include_in_analysis,analysisDrug,control_category,rna_include_in_analysis_bool,is_healthy_control,is_non_control,is_unclassified,present_in_expression,aml_analysis_eligible
+0,2096,00-00002,BA2392R,00-00002,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00003,BA2611R,00-00003,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00004,BA2506R,00-00004,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00005,BA2430R,00-00005,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00006,BA2448R,00-00006,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00007,BA2730R,00-00007,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00008,BA2845R,00-00008,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00009,BA2326R,20-00061,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00010,BA2341R,20-00077,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00011,BA2612R,20-00309,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00012,BA2973R,20-00452,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00013,BA2390R,20-00488,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00015,BA3218R,30-00636,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00016,BA3105R,30-00760,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00017,BA3402R,40-00944,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+0,2096,00-00018,BA3276R,40-01036,Healthy pooled CD34+,yes,,,,,,Healthy pooled CD34+,True,True,False,False,True,False
+4337,2152,17-00035,BA2038R,20-00520,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4338,2154,17-00036,BA2602R,20-00521,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4339,2438,17-00037,BA2964R,20-00522,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4340,2541,17-00038,BA2898R,20-00515,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4341,2361,17-00039,BA3003R,20-00516,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4342,2002,17-00040,BA2111R,20-00523,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4343,2349,17-00041,BA2827R,20-00524,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4344,2392,17-00042,BA2912R,20-00525,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4345,2132,17-00043,BA2437R,20-00526,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4346,2525,17-00044,BA2283R,20-00527,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4347,2211,17-00045,BA2057R,20-00528,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4348,2223,17-00046,BA2633R,20-00529,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4349,2299,17-00047,BA3034R,20-00530,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4350,2093,17-00048,BA2607R,20-00517,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4351,2084,17-00049,BA2761R,20-00531,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4352,2548,17-00050,BA2795R,20-00518,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4353,2505,17-00051,BA2182R,20-00532,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4354,2353,17-00052,BA2152R,20-00533,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
+4355,2428,17-00053,BA2381R,20-00534,Healthy Individual CD34+,yes,,,,,,Healthy Individual CD34+,True,True,False,False,True,False
+4355,2428,17-00055,BA2931R,20-00535,Healthy Individual BM MNC,yes,,,,,,Healthy Individual BM MNC,True,True,False,False,True,False
