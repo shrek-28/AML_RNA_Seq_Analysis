@@ -1,0 +1,4 @@
+dataset,column,total_values,unique_values,missing_values,minimum_length,maximum_length,example_values
+drug_response,dbgap_subject_id,63395,569,0,4,4,2476 | 2157 | 2269 | 2295 | 2313
+drug_response,dbgap_dnaseq_sample,60743,603,2652,7,7,BA2452D | BA2859D | BA2707D | BA3039D | BA3172D
+drug_response,dbgap_rnaseq_sample,55681,542,7714,7,7,BA3073R | BA2452R | BA2922R | BA2707R | BA2409R

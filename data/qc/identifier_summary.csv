@@ -1,0 +1,28 @@
+dataset,column,total_values,unique_values,missing_values,minimum_length,maximum_length,example_values
+drug_response,dbgap_subject_id,63395,569,0,4,4,2476 | 2157 | 2269 | 2295 | 2313
+drug_response,dbgap_dnaseq_sample,60743,603,2652,7,7,BA2452D | BA2859D | BA2707D | BA3039D | BA3172D
+drug_response,dbgap_rnaseq_sample,55681,542,7714,7,7,BA3073R | BA2452R | BA2922R | BA2707R | BA2409R
+sample_mapping,patientId,979,826,0,1,4,0 | 17 | 29 | 45 | 50
+sample_mapping,dbgap_subject_id,979,826,0,4,4,2096 | 2476 | 2157 | 2053 | 2269
+sample_mapping,labId,979,979,0,8,8,00-00002 | 00-00003 | 00-00004 | 00-00005 | 00-00006
+sample_mapping,dbgap_rnaseq_sample,735,735,244,7,7,BA2392R | BA2611R | BA2506R | BA2430R | BA2448R
+sample_mapping,rna_seq_id,735,735,244,8,8,00-00002 | 00-00003 | 00-00004 | 00-00005 | 00-00006
+sample_mapping,dbgap_dnaseq_sample,903,903,76,7,7,BA2102D | BA2005D | BA3074D | BA2555D | BA2452D
+sample_mapping,dna_seq_id,903,903,76,8,8,20-00548 | 14-00334 | 14-00395 | 20-00176 | 40-00001
+rna_expression,stable_id,22843,22843,0,15,15,ENSG00000000003 | ENSG00000000419 | ENSG00000000457 | ENSG00000000460 | ENSG00000000938
+mutation,dbgap_sample_id,11721,871,0,7,7,BA2336D | BA2643D | BA2067D | BA2673D | BA2265D
+mutation,amino_acids,11281,541,440,1,15,S/X | G/X | L/LCX | L/X | R/H
+clinical,dbgap_subject_id,942,805,0,4,4,2476 | 2157 | 2053 | 2269 | 2295
+clinical,dbgap_dnaseq_sample,903,903,39,7,7,BA2102D | BA2005D | BA3074D | BA2555D | BA2452D
+clinical,dbgap_rnaseq_sample,698,698,244,7,7,BA3073R | BA2452R | BA2922R | BA2707R | BA2409R
+clinical,manuscript_rnaseq,942,2,0,2,3,no | yes
+clinical,centerID,942,8,0,1,1,1 | 7 | 3 | 2 | 4
+clinical,priorMalignancyNonMyeloid,942,2,0,1,1,y | n
+clinical,dxAtSpecimenAcquisition,942,6,0,23,61,ACUTE MYELOID LEUKAEMIA (AML) AND RELATED PRECURSOR NEOPLASMS | ACUTE LEUKAEMIAS OF AMBIGUOUS LINEAGE | MYELODYSPLASTIC SYNDROMES | MYELODYSPLASTIC/MYELOPROLIFERATIVE NEOPLASMS | MYELOPROLIFERATIVE NEOPLASMS
+clinical,ageAtSpecimenAcquisition,926,82,16,3,4,27.0 | 31.0 | 36.0 | 70.0 | 71.0
+clinical,timeOfSampleCollectionRelativeToInclusion,942,135,0,1,4,0 | 1339 | 1354 | 1465 | 574
+clinical,specimenGroups,934,33,8,7,75,Initial Acute Leukemia Diagnosis | Relapse|Post-Transplant|Post-Chemotherapy | Post-Transplant|Residual Disease | Residual Disease|Post-Transplant | Post-Chemotherapy|Residual Disease
+clinical,diseaseStageAtSpecimenCollection,913,5,29,7,17,Initial Diagnosis | Relapse | Residual | Unknown | Remission
+clinical,specimenType,942,3,0,13,20,Bone Marrow Aspirate | Peripheral Blood | Leukapheresis
+clinical,rnaSeq,942,2,0,1,1,n | y
+clinical,analysisRnaSeq,942,2,0,1,1,n | y

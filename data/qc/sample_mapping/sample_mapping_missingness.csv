@@ -1,0 +1,13 @@
+dataset,column,missing_count,missing_percentage,non_missing_count
+sample_mapping,patientId,0,0.0,979
+sample_mapping,dbgap_subject_id,0,0.0,979
+sample_mapping,labId,0,0.0,979
+sample_mapping,dbgap_rnaseq_sample,244,24.92,735
+sample_mapping,rna_seq_id,244,24.92,735
+sample_mapping,rna_control,244,24.92,735
+sample_mapping,rna_include_in_analysis,244,24.92,735
+sample_mapping,dbgap_dnaseq_sample,76,7.76,903
+sample_mapping,dna_seq_id,76,7.76,903
+sample_mapping,dna_capture_type,76,7.76,903
+sample_mapping,dna_include_in_analysis,76,7.76,903
+sample_mapping,analysisDrug,37,3.78,942

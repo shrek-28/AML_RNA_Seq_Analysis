@@ -1,0 +1,18 @@
+dataset,column,value,frequency,percentage
+sample_mapping,rna_control,No,698,71.3
+sample_mapping,rna_control,nan,244,24.92
+sample_mapping,rna_control,Healthy Individual BM MNC,20,2.04
+sample_mapping,rna_control,Healthy pooled CD34+,16,1.63
+sample_mapping,rna_control,Healthy Individual CD34+,1,0.1
+sample_mapping,rna_include_in_analysis,yes,707,72.22
+sample_mapping,rna_include_in_analysis,nan,244,24.92
+sample_mapping,rna_include_in_analysis,no,28,2.86
+sample_mapping,dna_capture_type,NexteraV1.2,627,64.04
+sample_mapping,dna_capture_type,Nimblegen Custom Capture,276,28.19
+sample_mapping,dna_capture_type,nan,76,7.76
+sample_mapping,dna_include_in_analysis,yes,902,92.13
+sample_mapping,dna_include_in_analysis,nan,76,7.76
+sample_mapping,dna_include_in_analysis,no,1,0.1
+sample_mapping,analysisDrug,yes,631,64.45
+sample_mapping,analysisDrug,no,311,31.77
+sample_mapping,analysisDrug,nan,37,3.78

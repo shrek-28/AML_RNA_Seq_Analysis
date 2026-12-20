@@ -1,0 +1,14 @@
+dataset,variable,duplicate_count
+sample_mapping,ALL_COLUMNS,0
+sample_mapping,patientId,153
+sample_mapping,dbgap_subject_id,153
+sample_mapping,labId,0
+sample_mapping,dbgap_rnaseq_sample,243
+sample_mapping,rna_seq_id,243
+sample_mapping,rna_control,974
+sample_mapping,rna_include_in_analysis,976
+sample_mapping,dbgap_dnaseq_sample,75
+sample_mapping,dna_seq_id,75
+sample_mapping,dna_capture_type,976
+sample_mapping,dna_include_in_analysis,976
+sample_mapping,analysisDrug,976

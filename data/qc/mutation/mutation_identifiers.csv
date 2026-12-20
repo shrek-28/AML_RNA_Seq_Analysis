@@ -1,0 +1,3 @@
+dataset,column,total_values,unique_values,missing_values,minimum_length,maximum_length,example_values
+mutation,dbgap_sample_id,11721,871,0,7,7,BA2336D | BA2643D | BA2067D | BA2673D | BA2265D
+mutation,amino_acids,11281,541,440,1,15,S/X | G/X | L/LCX | L/X | R/H

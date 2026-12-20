@@ -1,0 +1,180 @@
+dataset,column,value,frequency,percentage
+drug_response,inhibitor,Imatinib,614,0.97
+drug_response,inhibitor,Sorafenib,598,0.94
+drug_response,inhibitor,Dasatinib,598,0.94
+drug_response,inhibitor,Sunitinib,595,0.94
+drug_response,inhibitor,Trametinib (GSK1120212),581,0.92
+drug_response,inhibitor,Erlotinib,576,0.91
+drug_response,inhibitor,Vandetanib (ZD6474),572,0.9
+drug_response,inhibitor,Nilotinib,570,0.9
+drug_response,inhibitor,Axitinib (AG-013736),567,0.89
+drug_response,inhibitor,Crizotinib (PF-2341066),567,0.89
+drug_response,inhibitor,Gefitinib,559,0.88
+drug_response,inhibitor,Pazopanib (GW786034),559,0.88
+drug_response,inhibitor,Quizartinib (AC220),556,0.88
+drug_response,inhibitor,Rapamycin,553,0.87
+drug_response,inhibitor,Lapatinib,551,0.87
+drug_response,inhibitor,Ruxolitinib (INCB018424),550,0.87
+drug_response,inhibitor,Bortezomib (Velcade),550,0.87
+drug_response,inhibitor,Midostaurin,550,0.87
+drug_response,inhibitor,Roscovitine (CYC-202),544,0.86
+drug_response,inhibitor,BMS-345541,543,0.86
+drug_response,inhibitor,Alisertib (MLN8237),543,0.86
+drug_response,inhibitor,A-674563,543,0.86
+drug_response,inhibitor,Tozasertib (VX-680),542,0.85
+drug_response,inhibitor,YM-155,542,0.85
+drug_response,inhibitor,CI-1040 (PD184352),542,0.85
+drug_response,inhibitor,Afatinib (BIBW-2992),542,0.85
+drug_response,inhibitor,SNS-032 (BMS-387032),541,0.85
+drug_response,inhibitor,SB-431542,541,0.85
+drug_response,inhibitor,JNJ-7706621,541,0.85
+drug_response,inhibitor,Tofacitinib (CP-690550),540,0.85
+drug_response,inhibitor,INK-128,540,0.85
+drug_response,inhibitor,VX-745,539,0.85
+drug_response,inhibitor,CYT387,539,0.85
+drug_response,inhibitor,CHIR-99021,539,0.85
+drug_response,inhibitor,GDC-0879,538,0.85
+drug_response,inhibitor,AZD1480,538,0.85
+drug_response,inhibitor,Vismodegib (GDC-0449),538,0.85
+drug_response,inhibitor,Selumetinib (AZD6244),538,0.85
+drug_response,inhibitor,PP242,538,0.85
+drug_response,inhibitor,AZD1152-HQPA (AZD2811),537,0.85
+drug_response,inhibitor,Bosutinib (SKI-606),537,0.85
+drug_response,inhibitor,Canertinib (CI-1033),537,0.85
+drug_response,inhibitor,Doramapimod (BIRB 796),537,0.85
+drug_response,inhibitor,Dovitinib (CHIR-258),537,0.85
+drug_response,inhibitor,Foretinib (XL880),536,0.85
+drug_response,inhibitor,GSK-1838705A,535,0.84
+drug_response,inhibitor,Cediranib (AZD2171),535,0.84
+drug_response,inhibitor,SGX-523,535,0.84
+drug_response,inhibitor,Idelalisib,535,0.84
+drug_response,inhibitor,Neratinib (HKI-272),535,0.84
+drug_response,inhibitor,Linifanib (ABT-869),535,0.84
+drug_response,inhibitor,MLN120B,535,0.84
+drug_response,inhibitor,Pelitinib (EKB-569),534,0.84
+drug_response,inhibitor,TG100-115,534,0.84
+drug_response,inhibitor,GSK-1904529A,533,0.84
+drug_response,inhibitor,JNJ-38877605,533,0.84
+drug_response,inhibitor,PD173955,533,0.84
+drug_response,inhibitor,PHA-665752,533,0.84
+drug_response,inhibitor,Vargetef,533,0.84
+drug_response,inhibitor,PI-103,533,0.84
+drug_response,inhibitor,KU-55933,532,0.84
+drug_response,inhibitor,Vatalanib (PTK787),532,0.84
+drug_response,inhibitor,Flavopiridol,532,0.84
+drug_response,inhibitor,MLN8054,532,0.84
+drug_response,inhibitor,KW-2449,531,0.84
+drug_response,inhibitor,Crenolanib,531,0.84
+drug_response,inhibitor,Motesanib (AMG-706),531,0.84
+drug_response,inhibitor,RAF265 (CHIR-265),531,0.84
+drug_response,inhibitor,JAK Inhibitor I,531,0.84
+drug_response,inhibitor,Saracatinib (AZD0530),530,0.84
+drug_response,inhibitor,NVP-TAE684,530,0.84
+drug_response,inhibitor,Regorafenib (BAY 73-4506),530,0.84
+drug_response,inhibitor,Cabozantinib,530,0.84
+drug_response,inhibitor,17-AAG (Tanespimycin),529,0.83
+drug_response,inhibitor,MGCD-265,529,0.83
+drug_response,inhibitor,AT7519,528,0.83
+drug_response,inhibitor,Masitinib (AB-1010),528,0.83
+drug_response,inhibitor,PRT062607,527,0.83
+drug_response,inhibitor,GSK690693,527,0.83
+drug_response,inhibitor,Tivozanib (AV-951),527,0.83
+drug_response,inhibitor,MK-2206,526,0.83
+drug_response,inhibitor,BEZ235,526,0.83
+drug_response,inhibitor,PHT-427,525,0.83
+drug_response,inhibitor,Ibrutinib (PCI-32765),525,0.83
+drug_response,inhibitor,NVP-ADW742,522,0.82
+drug_response,inhibitor,GW-2580,520,0.82
+drug_response,inhibitor,NF-kB Activation Inhibitor,520,0.82
+drug_response,inhibitor,Elesclomol,505,0.8
+drug_response,inhibitor,GDC-0941,498,0.79
+drug_response,inhibitor,STO609,490,0.77
+drug_response,inhibitor,LY-333531,490,0.77
+drug_response,inhibitor,H-89,486,0.77
+drug_response,inhibitor,KI20227,480,0.76
+drug_response,inhibitor,S31-201,476,0.75
+drug_response,inhibitor,SU11274,474,0.75
+drug_response,inhibitor,Venetoclax,430,0.68
+drug_response,inhibitor,Azacytidine,422,0.67
+drug_response,inhibitor,DBZ,420,0.66
+drug_response,inhibitor,Vemurafenib (PLX-4032),409,0.65
+drug_response,inhibitor,JQ1,400,0.63
+drug_response,inhibitor,Volasertib (BI-6727),400,0.63
+drug_response,inhibitor,Lenvatinib,393,0.62
+drug_response,inhibitor,Bay 11-7085,393,0.62
+drug_response,inhibitor,JNJ-28312141,385,0.61
+drug_response,inhibitor,Cytarabine,375,0.59
+drug_response,inhibitor,Ponatinib (AP24534),372,0.59
+drug_response,inhibitor,Nutlin 3a,366,0.58
+drug_response,inhibitor,Entospletinib (GS-9973),357,0.56
+drug_response,inhibitor,AGI-5198,341,0.54
+drug_response,inhibitor,AGI-6780,339,0.53
+drug_response,inhibitor,Palbociclib,338,0.53
+drug_response,inhibitor,OTX-015,333,0.53
+drug_response,inhibitor,Panobinostat,328,0.52
+drug_response,inhibitor,XAV-939,322,0.51
+drug_response,inhibitor,Gilteritinib,317,0.5
+drug_response,inhibitor,Lenalidomide,304,0.48
+drug_response,inhibitor,SR9011,303,0.48
+drug_response,inhibitor,ABT-737,282,0.44
+drug_response,inhibitor,Selinexor,274,0.43
+drug_response,inhibitor,Entrectinib,248,0.39
+drug_response,inhibitor,Artemisinin,221,0.35
+drug_response,inhibitor,Olaparib,162,0.26
+drug_response,inhibitor,Lovastatin,161,0.25
+drug_response,inhibitor,BI-2536,141,0.22
+drug_response,inhibitor,Indisulam,129,0.2
+drug_response,inhibitor,Staurosporine,116,0.18
+drug_response,inhibitor,PLX-4720,116,0.18
+drug_response,inhibitor,KN93,115,0.18
+drug_response,inhibitor,AMPK Inhibitor,114,0.18
+drug_response,inhibitor,SB-202190,114,0.18
+drug_response,inhibitor,PP2,114,0.18
+drug_response,inhibitor,LY294002,114,0.18
+drug_response,inhibitor,Go6976,114,0.18
+drug_response,inhibitor,p38 MAP Kinase Inhibitor,114,0.18
+drug_response,inhibitor,KN92,114,0.18
+drug_response,inhibitor,TG101348,113,0.18
+drug_response,inhibitor,SB-203580,113,0.18
+drug_response,inhibitor,Lestaurtinib (CEP-701),112,0.18
+drug_response,inhibitor,AKT Inhibitor IV,112,0.18
+drug_response,inhibitor,Tandutinib (MLN518),111,0.18
+drug_response,inhibitor,JNK Inhibitor II,111,0.18
+drug_response,inhibitor,Birinapant,97,0.15
+drug_response,inhibitor,AT-101,95,0.15
+drug_response,inhibitor,GSK-2879552,95,0.15
+drug_response,inhibitor,XMD 8-87,53,0.08
+drug_response,inhibitor,Baiclein,53,0.08
+drug_response,inhibitor,BLZ945,53,0.08
+drug_response,inhibitor,PH-797804,53,0.08
+drug_response,inhibitor,Etomoxir,52,0.08
+drug_response,inhibitor,NVP-AEW541,52,0.08
+drug_response,inhibitor,Ranolazine,52,0.08
+drug_response,inhibitor,Ralimetinib (LY2228820),50,0.08
+drug_response,inhibitor,Metformin,50,0.08
+drug_response,inhibitor,BMS-754807,49,0.08
+drug_response,inhibitor,Perhexiline maleate,43,0.07
+drug_response,inhibitor,SYK Inhibitor,7,0.01
+drug_response,inhibitor,R406,7,0.01
+drug_response,inhibitor,PD98059,7,0.01
+drug_response,inhibitor,PD153035,7,0.01
+drug_response,inhibitor,MEK1/2 Inhibitor,7,0.01
+drug_response,inhibitor,R547,6,0.01
+drug_response,inhibitor,SU14813,3,0.0
+drug_response,inhibitor,PRT062070,3,0.0
+drug_response,inhibitor,AST-487,3,0.0
+drug_response,inhibitor,AKT Inhibitor X,3,0.0
+drug_response,inhibitor,Everolimus,3,0.0
+drug_response,type,single-agent,63395,100.0
+drug_response,status,train/test,51010,80.46
+drug_response,status,combined,9363,14.77
+drug_response,status,exploratory,3022,4.77
+drug_response,paper_inclusion,True,63395,100.0
+drug_response,converged,True,63381,99.98
+drug_response,converged,False,14,0.02
+drug_response,all_gt_50,False,34637,54.64
+drug_response,all_gt_50,True,28758,45.36
+drug_response,all_lt_50,False,60138,94.86
+drug_response,all_lt_50,True,3257,5.14
+drug_response,curve_type,decreasing,54927,86.64
+drug_response,curve_type,increasing,8468,13.36

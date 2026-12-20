@@ -1,0 +1,15 @@
+dataset,column,total_values,unique_values,missing_values,minimum_length,maximum_length,example_values
+clinical,dbgap_subject_id,942,805,0,4,4,2476 | 2157 | 2053 | 2269 | 2295
+clinical,dbgap_dnaseq_sample,903,903,39,7,7,BA2102D | BA2005D | BA3074D | BA2555D | BA2452D
+clinical,dbgap_rnaseq_sample,698,698,244,7,7,BA3073R | BA2452R | BA2922R | BA2707R | BA2409R
+clinical,manuscript_rnaseq,942,2,0,2,3,no | yes
+clinical,centerID,942,8,0,1,1,1 | 7 | 3 | 2 | 4
+clinical,priorMalignancyNonMyeloid,942,2,0,1,1,y | n
+clinical,dxAtSpecimenAcquisition,942,6,0,23,61,ACUTE MYELOID LEUKAEMIA (AML) AND RELATED PRECURSOR NEOPLASMS | ACUTE LEUKAEMIAS OF AMBIGUOUS LINEAGE | MYELODYSPLASTIC SYNDROMES | MYELODYSPLASTIC/MYELOPROLIFERATIVE NEOPLASMS | MYELOPROLIFERATIVE NEOPLASMS
+clinical,ageAtSpecimenAcquisition,926,82,16,3,4,27.0 | 31.0 | 36.0 | 70.0 | 71.0
+clinical,timeOfSampleCollectionRelativeToInclusion,942,135,0,1,4,0 | 1339 | 1354 | 1465 | 574
+clinical,specimenGroups,934,33,8,7,75,Initial Acute Leukemia Diagnosis | Relapse|Post-Transplant|Post-Chemotherapy | Post-Transplant|Residual Disease | Residual Disease|Post-Transplant | Post-Chemotherapy|Residual Disease
+clinical,diseaseStageAtSpecimenCollection,913,5,29,7,17,Initial Diagnosis | Relapse | Residual | Unknown | Remission
+clinical,specimenType,942,3,0,13,20,Bone Marrow Aspirate | Peripheral Blood | Leukapheresis
+clinical,rnaSeq,942,2,0,1,1,n | y
+clinical,analysisRnaSeq,942,2,0,1,1,n | y

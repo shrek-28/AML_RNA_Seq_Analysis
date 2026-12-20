@@ -1,0 +1,3 @@
+dataset,column,count,mean,std,min,25%,50%,75%,max,missing_count,unique_values
+sample_mapping,patientId,979.0,2723.6874361593464,1470.9455663821038,0.0,1603.0,2360.0,4339.5,5275.0,0,826
+sample_mapping,dbgap_subject_id,979.0,2402.576098059244,238.24353224192038,2000.0,2198.0,2394.0,2602.5,2835.0,0,826

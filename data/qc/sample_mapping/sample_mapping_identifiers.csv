@@ -1,0 +1,8 @@
+dataset,column,total_values,unique_values,missing_values,minimum_length,maximum_length,example_values
+sample_mapping,patientId,979,826,0,1,4,0 | 17 | 29 | 45 | 50
+sample_mapping,dbgap_subject_id,979,826,0,4,4,2096 | 2476 | 2157 | 2053 | 2269
+sample_mapping,labId,979,979,0,8,8,00-00002 | 00-00003 | 00-00004 | 00-00005 | 00-00006
+sample_mapping,dbgap_rnaseq_sample,735,735,244,7,7,BA2392R | BA2611R | BA2506R | BA2430R | BA2448R
+sample_mapping,rna_seq_id,735,735,244,8,8,00-00002 | 00-00003 | 00-00004 | 00-00005 | 00-00006
+sample_mapping,dbgap_dnaseq_sample,903,903,76,7,7,BA2102D | BA2005D | BA3074D | BA2555D | BA2452D
+sample_mapping,dna_seq_id,903,903,76,8,8,20-00548 | 14-00334 | 14-00395 | 20-00176 | 40-00001
